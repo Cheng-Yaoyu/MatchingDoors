@@ -1,0 +1,31 @@
+module
+
+public import MatchingDoors.CurvatureBounds
+public import MatchingDoors.CurvatureCertificate
+public import MatchingDoors.CurvatureCutoff
+public import MatchingDoors.CurvatureLowerBounds
+public import MatchingDoors.CurvatureReentry
+public import MatchingDoors.CutoffLimit
+public import MatchingDoors.EducationExamples
+public import MatchingDoors.Equilibrium
+public import MatchingDoors.FeasiblePrices
+public import MatchingDoors.GenderEquilibrium
+public import MatchingDoors.GenderExample
+public import MatchingDoors.GenderSorting
+public import MatchingDoors.HazardOrder
+public import MatchingDoors.Identities
+public import MatchingDoors.Illustrations
+public import MatchingDoors.LargeIncome
+public import MatchingDoors.LinearResults
+public import MatchingDoors.Model
+public import MatchingDoors.Numerics
+public import MatchingDoors.OriginRecovery
+public import MatchingDoors.PriceRange
+public import MatchingDoors.Selection
+public import MatchingDoors.ShareExamples
+public import MatchingDoors.SmallCurvature
+public import MatchingDoors.SurvivalShape
+public import MatchingDoors.Transfers
+public import MatchingDoors.UtilityAccounting
+public import MatchingDoors.UtilityEquilibrium
+public import MatchingDoors.VaryingShares
